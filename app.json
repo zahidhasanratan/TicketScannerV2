@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "ESCANNER",
+    "slug": "escanner",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/scanner.gif",
+      "resizeMode": "contain",
+      "backgroundColor": "#667eea"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow ESCANNER to access your camera to scan barcodes and QR codes."
+        }
+      ],
+      "expo-font"
+    ],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.escanner.escanner",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app needs access to your camera to scan barcodes and QR codes"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/scanner.gif",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.escanner.escanner",
+      "permissions": [
+        "CAMERA"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/scanner.gif"
+    }
+  }
+}
